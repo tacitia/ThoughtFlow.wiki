@@ -1,0 +1,11 @@
+# What is ThoughtFlow?
+
+ThoughtFlow is a web-based app, being designed to help you discover related work with less effort so that you could focus on the paper / proposal writing process.
+
+# What can I do with it?
+
+1. In the "Write" mode, You can upload a paper or proposal you are working on, and ThoughtFlow will recommend a set of possibly relevant publications from PubMed for each paragraph based on topic modeling. You can develop your proposal, add citations, and when you are done, download the proposal with a list of references at the end.
+
+2. In the "Explore" mode, you can browse terms that frequently appear in a publication collection and browse publications organized by topics. Since the organizational principle of the publication collection is different from what you'd get by following citations, you may discover relevant publications that would be overlooked otherwise.
+
+For more details on how to use the tool, please checkout [this video](https://www.youtube.com/watch?v=j8yNIUf3joU&feature=youtu.be).
