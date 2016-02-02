@@ -1,6 +1,8 @@
 ### What is ThoughtFlow?
 
-ThoughtFlow is a web-based app, being designed to help you discover related work with less effort so that you could focus on the paper / proposal writing process.
+ThoughtFlow is a web-based app, being designed to help you discover related work with less effort so that you could focus on the paper / proposal writing process. It is hosted at http://brainconnect.cs.brown.edu
+
+It is still in its early design stage, and any feedback would be highly appreciated! Please leave any comment / feature request / bug report as Issues or email hua_guo@brown.edu.
 
 ### What can I do with it?
 
